@@ -1,0 +1,11 @@
+2023-08-30 11:54:29.336 [info] Log level: Info
+2023-08-30 11:54:29.337 [info] Validating found git in: "git"
+2023-08-30 11:54:29.337 [info] Using git "2.34.1" from "git"
+2023-08-30 11:54:29.361 [info] > git rev-parse --show-toplevel [24ms]
+2023-08-30 11:54:29.362 [info] fatal: not a git repository (or any of the parent directories): .git
+2023-08-30 11:54:29.377 [info] > git rev-parse --show-toplevel [7ms]
+2023-08-30 11:54:29.377 [info] fatal: not a git repository (or any of the parent directories): .git
+2023-08-30 12:00:51.606 [info] > git rev-parse --show-toplevel [156ms]
+2023-08-30 12:00:51.606 [info] fatal: not a git repository (or any of the parent directories): .git
+2023-08-30 12:07:43.667 [info] > git rev-parse --show-toplevel [6ms]
+2023-08-30 12:07:43.667 [info] fatal: not a git repository (or any of the parent directories): .git

@@ -1,0 +1,10 @@
+2023-08-30 11:54:25.482 [info] Extension host with pid 552 started
+2023-08-30 11:54:25.536 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*'
+2023-08-30 11:54:25.566 [info] Lock '/home/arenas/.vscode-server/data/User/workspaceStorage/aa4a7fde50bebd34074e85427d69adea/vscode.lock': Lock acquired.
+2023-08-30 11:54:25.690 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2023-08-30 11:54:25.911 [info] Eager extensions activated
+2023-08-30 11:54:25.913 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2023-08-30 11:54:25.914 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2023-08-30 11:54:29.128 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: 'api', root cause: vscode.github
+2023-08-30 12:00:51.189 [info] ExtensionService#_doActivateExtension vscode.html-language-features, startup: false, activationEvent: 'onLanguage:html'
+2023-08-30 12:00:51.191 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
