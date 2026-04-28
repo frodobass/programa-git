@@ -147,3 +147,17 @@ git add
 git add web.html
 git init
 git status
+git --version
+git config --global user.name "Frodo"
+git config --global user.email "bassarenas@gmail.com"
+git init
+git remote add origin https://github.com/usuario/repositorio.git
+git add.
+git add .
+git commit -m "Primer commit"
+git push -u origin main
+git add.
+git commit -m "Primer commit" git push -u origin main
+clear
+git add.
+git commit -m "Primer commit" git push -u origin main
