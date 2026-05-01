@@ -161,3 +161,152 @@ git commit -m "Primer commit" git push -u origin main
 clear
 git add.
 git commit -m "Primer commit" git push -u origin main
+programa-git
+Programa-Git
+git -version
+git --version
+clear
+git init
+git remote add github https://github.com/frodobass/program-git.git
+git remote -v
+git add .
+git commit -m "mi primer commit (que tal todo)"
+git push github master
+git push github main
+git push github master
+clear
+git push github master
+git push github main
+git push github master
+git push github main
+cat >kotlin.txt
+cat > kotlin.txt
+git add.
+git add .
+git commit -m "añadido datos"
+git push github master
+git push github main
+git branch
+git push github master
+git push github master -M main
+git push -u github main
+git add .
+git commit -m "mi primer commit"
+git push -u github main
+git log
+git init
+git add .
+git commit -m "mi primer commit"
+git branch -M main
+clear
+ls
+cd --
+ls
+cd --
+ls
+git status
+clar
+clear
+ls
+cd documentos
+clear
+git version
+clear
+git init
+git remote add github https://github.com/frodobass/programa-git.git
+git remote -v
+git add .
+git commit -m "primer commit"
+git push github master
+git branch -u master
+git branch -M master
+git push -u github master
+git branch -M master
+git push -u github master
+git push -u github main
+git push github main
+clear
+git init
+git remote add github https://github.com/frodobass/programa-git.git
+git add README.md
+ls
+git commit -m "primer commit" 
+git remote -v
+git add .
+git commit -m "Primer commit"
+git push github master
+git remote add github git@github.com:frodobass/programa-git.git
+git remote add origin git@github.com:frodobass/programa-git.git
+
+git remote add origin https://github.com/frodobass/programa-git.git
+git push -u origin main
+git remote add origin git@github.com:frodobass/programa-git.git
+git branch -M main
+git push -u origin main
+echo "# programa-git" >> README.md 
+git init 
+git add README.md 
+git commit -m "primer commit" 
+git branch -M main 
+git remote add origin https://github.com/frodobass/programa-git.git
+git push -u origin main
+clear
+git init
+cd home
+git remote -v
+git remote add github  https://github.com/frodobass/program-git.git
+git remote add github https://github.com/frodobass/program-git.git (push)
+git remote add github https://github.com/frodobass/program-git.git 
+git remote add github https://github.com/frodobass/programa-git.git
+git remote remove github
+git remote add github https://github.com/frodobass/programa-git.git
+git remote remove github
+git remote add github https://github.com/frodobass/programa-git.git
+git remote -v
+git add .
+git commit -m "my first commit"
+git push github master
+git push github main
+git branch -M master
+git push -u github master
+git branch
+clear
+git init
+git remote add github https://github.com/frodobass/programa-git.git
+git remote remove github
+git remote add github https://github.com/frodobass/programa-git.git
+git remote -v
+git add .
+git commit -m "my first commit"
+git push github master
+cat > kotlin.txt
+git commit -m "añadido datos"
+git add kotlin.txt
+git add .
+git commit -m "Update kotlin file"
+git push origin master
+git push origin main
+git push origin master
+cat > kotlin.txt
+git push master
+rm kotlin.txt
+git add .
+git commit -m "Delete kotlin file"
+git push origin main
+git add .
+git commit -m "Delete kotlin file"
+git push origin master
+git remote -v
+git remote add github https://github.com/frodobass/programa-git.git  
+rm kotlin.txt
+git push master
+rm kotlin.txt
+clear
+git status
+nano kotlin.txt
+cat > kotlin.txt
+git commit 
+git commit -m "añadido datos"
+git add kotlin.txt
+git commit -m "Add kotlin file"
+git push origin master
